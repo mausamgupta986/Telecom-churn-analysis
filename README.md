@@ -61,7 +61,7 @@ Churn is highly concentrated, which makes it fixable:
 
 ## 2. Business problem and objectives
 
-A telecom provider (a fictional California company in this dataset) is losing about one in four customers. Management needs to know where to act first and what is at stake. One of the questions this dataset was designed around is whether the company is losing high-value customers. The answer here is yes.
+A telecom provider (a fictional California company in this dataset) is losing about one in four customers. Management needs to know where to act first and what is at stake. One of the questions this dataset was designed around is whether the company is losing high-value customers. The answer here is **yes**.
 
 The analysis answers five questions:
 
@@ -79,7 +79,7 @@ The analysis answers five questions:
 
 ### 3.1 Source and structure
 
-- **Source:** Telecom Customer Churn dataset, [Maven Analytics Data Playground](https://mavenanalytics.io/data-playground/telecom-customer-churn). A fictional California telecom company; 7,043 customers; Q2 2022. Licence: Public Domain, per the source page.
+- **Source:** Telecom Customer Churn dataset, [Maven Analytics Data Playground](https://www.kaggle.com/datasets/johnp47/maven-churn-dataset). A fictional California telecom company; 7,043 customers; Q2 2022. Licence: Public Domain, per the source page.
 - One row per customer: **7,043 customers and 1,106 cities**. The Power BI table has 41 columns (raw columns plus calculated columns).
 - Customer Status has three values: **Stayed (4,720)**, **Churned (1,869)** and **Joined (454)**.
 - The data is a single snapshot with no date column, so trends over time can't be analysed.
